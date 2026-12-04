@@ -1,0 +1,601 @@
+loyalty_card_number,annual_spend,customer_id,age_group,region,occupation_group
+********0001,2580000,CUST-296E96A322F1,20-29,Andina,Comercio y oficios
+********0002,5400000,CUST-94DD97AA3B24,30-39,Pacífica,Tecnología y diseño
+********0003,5320000,CUST-FABDC247E013,30-39,Andina,Salud y educación
+********0004,4290000,CUST-A9D23BEDA145,60-69,Andina,Servicios profesionales
+********0005,3670000,CUST-B3657C1B9CD8,20-29,Andina,Comercio y oficios
+********0006,3980000,CUST-62C436A0044D,30-39,Andina,Comercio y oficios
+********0007,3900000,CUST-811D9B6838A2,40-49,Andina,Tecnología y diseño
+********0008,3010000,CUST-10F05A848CC2,20-29,Andina,Salud y educación
+********0009,3820000,CUST-3D250EACA78F,50-59,Andina,Servicios profesionales
+********0010,2780000,CUST-18CF296F907E,20-29,Andina,Tecnología y diseño
+********0011,3860000,CUST-84E84EC021C7,60-69,Andina,Salud y educación
+********0012,5860000,CUST-983D4E7BA526,50-59,Andina,Salud y educación
+********0013,2560000,CUST-9B8FE18410DA,20-29,Andina,Tecnología y diseño
+********0014,7310000,CUST-87ACA3F1985E,50-59,Andina,Servicios profesionales
+********0015,4090000,CUST-133960246539,40-49,Andina,Comercio y oficios
+********0016,8540000,CUST-034CDED53A0D,30-39,Andina,Tecnología y diseño
+********0017,5660000,CUST-90B4A7BD0CA1,40-49,Andina,Tecnología y diseño
+********0018,3420000,CUST-52049A3A028D,30-39,Caribe,Servicios profesionales
+********0019,5000000,CUST-8510322777D7,40-49,Andina,Salud y educación
+********0020,5180000,CUST-3F2033EFDDEF,50-59,Andina,Salud y educación
+********0021,3470000,CUST-E9EF3BDDABE5,20-29,Andina,Servicios profesionales
+********0022,4860000,CUST-ED62C5794059,50-59,Caribe,Servicios profesionales
+********0023,2760000,CUST-A513E874EFA1,30-39,Andina,Tecnología y diseño
+********0024,1840000,CUST-0EA51F881529,40-49,Andina,Tecnología y diseño
+********0025,4410000,CUST-23D528A1D122,30-39,Andina,Comercio y oficios
+********0026,2230000,CUST-29351D678E04,40-49,Andina,Salud y educación
+********0027,4330000,CUST-90C6E558EE88,60-69,Andina,Tecnología y diseño
+********0028,4490000,CUST-F40CE254FF09,20-29,Andina,Servicios profesionales
+********0029,4390000,CUST-4A57D67E8A71,50-59,Andina,Tecnología y diseño
+********0030,5290000,CUST-A65CD7619657,40-49,Andina,Salud y educación
+********0031,7920000,CUST-369AA7DA6B3C,60-69,Andina,Salud y educación
+********0032,5680000,CUST-36F91568E80F,50-59,Pacífica,Servicios profesionales
+********0033,6030000,CUST-B2E7DA9EA14F,60-69,Pacífica,Comercio y oficios
+********0034,2550000,CUST-5BE2413A8AC9,40-49,Andina,Tecnología y diseño
+********0035,4360000,CUST-386B15888492,40-49,Andina,Servicios profesionales
+********0036,8660000,CUST-6BC3B48BDEFF,60-69,Andina,Tecnología y diseño
+********0037,5940000,CUST-5354445B8218,50-59,Andina,Tecnología y diseño
+********0038,3550000,CUST-8F3745DD368B,30-39,Andina,Servicios profesionales
+********0039,3870000,CUST-128945B148E2,40-49,Andina,Salud y educación
+********0040,4550000,CUST-F8D862AD3CAD,40-49,Caribe,Servicios profesionales
+********0041,3860000,CUST-4943F90A874B,30-39,Andina,Servicios profesionales
+********0042,2570000,CUST-327CF71B6A8F,30-39,Andina,Comercio y oficios
+********0043,2970000,CUST-C2A93CB7BEDC,50-59,Caribe,Comercio y oficios
+********0044,2110000,CUST-4CB8536B4EB1,30-39,Andina,Servicios profesionales
+********0045,2270000,CUST-E567972E1F77,50-59,Andina,Tecnología y diseño
+********0046,3910000,CUST-077EADE1F223,40-49,Andina,Servicios profesionales
+********0047,4210000,CUST-8933E461853E,30-39,Andina,Tecnología y diseño
+********0048,2990000,CUST-111AAC3D1D91,30-39,Andina,Salud y educación
+********0049,2650000,CUST-DD6FF70EEE43,40-49,Andina,Salud y educación
+********0050,4140000,CUST-5791E56D1F2B,60-69,Caribe,Comercio y oficios
+********0051,3020000,CUST-D9952EE285FA,60-69,Caribe,Salud y educación
+********0052,2980000,CUST-F52545224CB0,50-59,Caribe,Salud y educación
+********0053,3540000,CUST-21A49D4DCE70,30-39,Andina,Servicios profesionales
+********0054,4080000,CUST-A6B007A03168,40-49,Andina,Servicios profesionales
+********0055,3780000,CUST-2FCF45D05648,40-49,Andina,Salud y educación
+********0056,2600000,CUST-AD6549809845,20-29,Andina,Salud y educación
+********0057,2610000,CUST-D1792A6BB762,30-39,Andina,Salud y educación
+********0058,7950000,CUST-493192B8F122,60-69,Andina,Salud y educación
+********0059,3020000,CUST-54C15CDE7444,40-49,Andina,Comercio y oficios
+********0060,4740000,CUST-E0B5CD3E52F3,20-29,Andina,Tecnología y diseño
+********0061,3230000,CUST-A5A83F80A4EE,40-49,Andina,Salud y educación
+********0062,7290000,CUST-A908890438F4,60-69,Andina,Servicios profesionales
+********0063,2340000,CUST-64AF1469CBFD,50-59,Andina,Salud y educación
+********0064,2300000,CUST-532AA03E30A2,20-29,Andina,Servicios profesionales
+********0065,2590000,CUST-149526D2DFBA,30-39,Andina,Servicios profesionales
+********0066,3020000,CUST-DD50EAC5689C,40-49,Andina,Comercio y oficios
+********0067,5590000,CUST-BE0C2F1AE4F7,40-49,Andina,Servicios profesionales
+********0068,4520000,CUST-3EC592CF37EB,30-39,Caribe,Tecnología y diseño
+********0069,2500000,CUST-10170381468B,30-39,Andina,Servicios profesionales
+********0070,3870000,CUST-E58F6CDBD451,40-49,Andina,Comercio y oficios
+********0071,3990000,CUST-5774C8941710,30-39,Andina,Comercio y oficios
+********0072,1960000,CUST-6CA88F742A0E,20-29,Caribe,Salud y educación
+********0073,3210000,CUST-BD9F3B8E82AB,40-49,Andina,Comercio y oficios
+********0074,2890000,CUST-37792A154522,20-29,Andina,Servicios profesionales
+********0075,3550000,CUST-15242A27F2B7,40-49,Andina,Servicios profesionales
+********0076,5470000,CUST-96BCA7B05A99,60-69,Andina,Servicios profesionales
+********0077,3150000,CUST-08F56E6E9641,40-49,Andina,Servicios profesionales
+********0078,2450000,CUST-C8B9EDC5073A,20-29,Andina,Servicios profesionales
+********0079,4180000,CUST-AB0F1C3DF5C1,40-49,Pacífica,Servicios profesionales
+********0080,2200000,CUST-F75E323B2924,20-29,Andina,Comercio y oficios
+********0081,2310000,CUST-E7BD776B4C4C,60-69,Pacífica,Servicios profesionales
+********0082,3890000,CUST-60DFDBC71EA4,50-59,Andina,Servicios profesionales
+********0083,4980000,CUST-51A9D9C1C26A,60-69,Pacífica,Salud y educación
+********0084,2880000,CUST-B7193E89B96B,40-49,Pacífica,Servicios profesionales
+********0085,5740000,CUST-2BA345E490A0,30-39,Andina,Servicios profesionales
+********0086,3810000,CUST-A80237A5F2C1,30-39,Andina,Tecnología y diseño
+********0087,4610000,CUST-82CF0363C154,20-29,Andina,Tecnología y diseño
+********0088,5370000,CUST-F976AEE771EA,60-69,Andina,Servicios profesionales
+********0089,2910000,CUST-6F67EEB9260B,50-59,Andina,Comercio y oficios
+********0090,4770000,CUST-F579022D1CD4,40-49,Pacífica,Tecnología y diseño
+********0091,3070000,CUST-A3CF7EAB3515,30-39,Andina,Salud y educación
+********0092,3120000,CUST-A49EDE64231C,50-59,Pacífica,Servicios profesionales
+********0093,4400000,CUST-AD23197E7D49,60-69,Caribe,Comercio y oficios
+********0094,3650000,CUST-84EE1D0861F9,60-69,Andina,Salud y educación
+********0095,2230000,CUST-E9FC284F07AE,40-49,Andina,Salud y educación
+********0096,4230000,CUST-F9325804AE77,60-69,Caribe,Servicios profesionales
+********0097,5310000,CUST-A58DFAFB274C,40-49,Andina,Servicios profesionales
+********0098,3550000,CUST-F3F282019C99,60-69,Andina,Comercio y oficios
+********0099,2220000,CUST-E7962155073F,20-29,Andina,Salud y educación
+********0100,3420000,CUST-62B9FC8C6244,40-49,Andina,Comercio y oficios
+********0101,3340000,CUST-C0F74032DD32,40-49,Andina,Salud y educación
+********0102,1960000,CUST-62DE02D770F2,20-29,Caribe,Servicios profesionales
+********0103,5520000,CUST-A7EF92310276,40-49,Andina,Tecnología y diseño
+********0104,3360000,CUST-C2AA11BD563A,20-29,Andina,Comercio y oficios
+********0105,5430000,CUST-C4C7F8325157,50-59,Andina,Tecnología y diseño
+********0106,4360000,CUST-E579C784407B,60-69,Caribe,Tecnología y diseño
+********0107,3650000,CUST-8FC1201C4C1E,60-69,Andina,Tecnología y diseño
+********0108,2620000,CUST-3683DD2F4B49,40-49,Caribe,Servicios profesionales
+********0109,2590000,CUST-FEA77EF80294,40-49,Andina,Servicios profesionales
+********0110,2860000,CUST-9233FB6B5BEA,50-59,Andina,Salud y educación
+********0111,4270000,CUST-965DE142ACF4,60-69,Andina,Salud y educación
+********0112,5190000,CUST-4080FFCB689F,30-39,Andina,Tecnología y diseño
+********0113,3070000,CUST-B387A22F5E68,30-39,Andina,Salud y educación
+********0114,2750000,CUST-E0F43F0850BA,40-49,Andina,Tecnología y diseño
+********0115,2800000,CUST-754BD194A4E8,50-59,Caribe,Comercio y oficios
+********0116,5360000,CUST-F835E2956844,40-49,Caribe,Servicios profesionales
+********0117,3540000,CUST-E314A176811C,40-49,Andina,Comercio y oficios
+********0118,3120000,CUST-AC2BBCE13B5B,30-39,Andina,Tecnología y diseño
+********0119,2320000,CUST-75BBC4395219,20-29,Andina,Salud y educación
+********0120,2030000,CUST-7D994CB20367,50-59,Andina,Tecnología y diseño
+********0121,1270000,CUST-3A55F87CEBCB,30-39,Andina,Salud y educación
+********0122,4280000,CUST-1B5396E0CF3F,30-39,Andina,Salud y educación
+********0123,6750000,CUST-22ECC546193B,50-59,Andina,Salud y educación
+********0124,4930000,CUST-D17817329E72,40-49,Andina,Servicios profesionales
+********0125,2060000,CUST-F22C3EACC091,40-49,Andina,Salud y educación
+********0126,2270000,CUST-A8AA7E5D0515,30-39,Andina,Tecnología y diseño
+********0127,3460000,CUST-DD76194FC3B5,40-49,Andina,Servicios profesionales
+********0128,3120000,CUST-D68AA0381723,60-69,Andina,Servicios profesionales
+********0129,3280000,CUST-DEB7D054B6EE,20-29,Andina,Tecnología y diseño
+********0130,4350000,CUST-935953E6C3FD,20-29,Caribe,Comercio y oficios
+********0131,2520000,CUST-AB31522E62C5,20-29,Andina,Salud y educación
+********0132,2780000,CUST-4D159273C380,60-69,Andina,Comercio y oficios
+********0133,2070000,CUST-87E619B2ECAF,50-59,Caribe,Salud y educación
+********0134,1810000,CUST-88D8E4E7D0E1,40-49,Andina,Salud y educación
+********0135,2150000,CUST-B56B221F9D7E,60-69,Andina,Servicios profesionales
+********0136,5080000,CUST-C1D9B42ABA77,40-49,Pacífica,Salud y educación
+********0137,5550000,CUST-EF5AE8DE0EA1,50-59,Pacífica,Servicios profesionales
+********0138,2930000,CUST-A79A6FE13655,30-39,Pacífica,Servicios profesionales
+********0139,5970000,CUST-D20D252A34A2,60-69,Andina,Salud y educación
+********0140,3170000,CUST-4CEBA8D5F559,20-29,Andina,Servicios profesionales
+********0141,3960000,CUST-E2BE4D14EF7E,40-49,Andina,Tecnología y diseño
+********0142,3000000,CUST-ED079138CACF,60-69,Andina,Servicios profesionales
+********0143,2610000,CUST-A62AD303BD8D,20-29,Andina,Comercio y oficios
+********0144,3520000,CUST-9234F9F9C5FD,20-29,Andina,Comercio y oficios
+********0145,1600000,CUST-26DA7C4EF3FE,30-39,Caribe,Comercio y oficios
+********0146,3520000,CUST-5780DE5AFD58,60-69,Caribe,Salud y educación
+********0147,2560000,CUST-B7AA566C0BFD,40-49,Andina,Salud y educación
+********0148,3660000,CUST-ADFE4BBD9433,50-59,Andina,Comercio y oficios
+********0149,2040000,CUST-7E23413EFFAD,20-29,Andina,Salud y educación
+********0150,5190000,CUST-A02B9EEA3D2D,40-49,Caribe,Comercio y oficios
+********0151,2620000,CUST-B2E268A5FABF,50-59,Andina,Servicios profesionales
+********0152,1600000,CUST-8EFD49E5BDA6,20-29,Andina,Comercio y oficios
+********0153,1810000,CUST-F85894DD4053,20-29,Andina,Salud y educación
+********0154,5830000,CUST-B93E69CFA2FD,50-59,Andina,Servicios profesionales
+********0155,3290000,CUST-C1EF286B682A,20-29,Andina,Servicios profesionales
+********0156,4590000,CUST-ED51CF0EF9D5,20-29,Caribe,Tecnología y diseño
+********0157,2300000,CUST-AF80E871F9AB,30-39,Andina,Comercio y oficios
+********0158,3410000,CUST-88EA6ECFC788,50-59,Caribe,Salud y educación
+********0159,2140000,CUST-0A9327F91BD5,20-29,Andina,Servicios profesionales
+********0160,3640000,CUST-F8C8F08BA65E,30-39,Caribe,Servicios profesionales
+********0161,3190000,CUST-E950392F0E3E,50-59,Caribe,Comercio y oficios
+********0162,4930000,CUST-1C45322DAE11,20-29,Caribe,Salud y educación
+********0163,4870000,CUST-825C82D6864A,50-59,Caribe,Salud y educación
+********0164,1490000,CUST-C0A29AE0782B,40-49,Andina,Comercio y oficios
+********0165,4280000,CUST-C22C14C09EC2,60-69,Andina,Comercio y oficios
+********0166,4220000,CUST-C6FC91FAE365,30-39,Andina,Salud y educación
+********0167,3210000,CUST-40497A4860A3,50-59,Andina,Tecnología y diseño
+********0168,2370000,CUST-E8F3A82B132E,20-29,Caribe,Servicios profesionales
+********0169,2190000,CUST-2FC6834BB1A6,20-29,Andina,Servicios profesionales
+********0170,3560000,CUST-E09B88227852,20-29,Andina,Comercio y oficios
+********0171,3070000,CUST-3114D6631E64,20-29,Andina,Salud y educación
+********0172,9050000,CUST-1BDC77B8080F,60-69,Andina,Servicios profesionales
+********0173,5800000,CUST-E8089429912E,60-69,Andina,Salud y educación
+********0174,3330000,CUST-47BE34DC6042,20-29,Pacífica,Servicios profesionales
+********0175,2050000,CUST-8D3E4EF863BF,40-49,Andina,Tecnología y diseño
+********0176,4060000,CUST-E73146E40B6F,20-29,Andina,Servicios profesionales
+********0177,2330000,CUST-BC0E25706BCA,40-49,Caribe,Servicios profesionales
+********0178,2900000,CUST-7BF3E0448E33,40-49,Caribe,Tecnología y diseño
+********0179,2810000,CUST-CDEADD48180F,60-69,Andina,Salud y educación
+********0180,4130000,CUST-8AD74C2B43DA,50-59,Andina,Servicios profesionales
+********0181,2320000,CUST-D7DF00298D18,60-69,Andina,Tecnología y diseño
+********0182,3800000,CUST-B78916330831,40-49,Pacífica,Salud y educación
+********0183,4210000,CUST-4EA14E963551,50-59,Andina,Comercio y oficios
+********0184,2690000,CUST-DA04D352615C,20-29,Andina,Servicios profesionales
+********0185,5360000,CUST-8EA2C3E6141B,30-39,Andina,Tecnología y diseño
+********0186,3820000,CUST-48461359D3E6,60-69,Pacífica,Tecnología y diseño
+********0187,4580000,CUST-0E7C1060F6CE,60-69,Andina,Salud y educación
+********0188,4820000,CUST-7F73E7CE145A,40-49,Pacífica,Servicios profesionales
+********0189,3390000,CUST-735513B2D0A2,50-59,Andina,Salud y educación
+********0190,2350000,CUST-07EF9F120D6C,30-39,Andina,Comercio y oficios
+********0191,4530000,CUST-304373F84F65,60-69,Andina,Salud y educación
+********0192,3430000,CUST-E0FA5E9D5105,50-59,Andina,Comercio y oficios
+********0193,3140000,CUST-97E65901DE2F,50-59,Andina,Salud y educación
+********0194,2720000,CUST-39B772854B68,30-39,Pacífica,Salud y educación
+********0195,2820000,CUST-904B5FDDA945,20-29,Caribe,Salud y educación
+********0196,3330000,CUST-EE2BB5642386,20-29,Andina,Servicios profesionales
+********0197,4230000,CUST-25D95327DC8C,40-49,Andina,Salud y educación
+********0198,5270000,CUST-51A96753E3F1,40-49,Andina,Salud y educación
+********0199,3790000,CUST-D01FDC6E799C,40-49,Andina,Servicios profesionales
+********0200,2310000,CUST-B8ADEDEA1A94,20-29,Caribe,Servicios profesionales
+********0201,3320000,CUST-8BE5B0CA95FE,60-69,Andina,Servicios profesionales
+********0202,1370000,CUST-A811CCD00628,30-39,Andina,Salud y educación
+********0203,4110000,CUST-B3A032A1A8F4,30-39,Pacífica,Servicios profesionales
+********0204,2920000,CUST-80862FEE1449,30-39,Andina,Servicios profesionales
+********0205,4410000,CUST-BBB720ECD2DB,40-49,Andina,Servicios profesionales
+********0206,10210000,CUST-FA487D2B5DB9,60-69,Andina,Servicios profesionales
+********0207,1630000,CUST-1A26C88C9A27,20-29,Andina,Salud y educación
+********0208,2240000,CUST-AB31A07D6775,60-69,Andina,Comercio y oficios
+********0209,3240000,CUST-2D8E0BD7BF2E,40-49,Andina,Salud y educación
+********0210,3110000,CUST-D05C00E5A5A1,50-59,Andina,Servicios profesionales
+********0211,3110000,CUST-5E2AC6C1E8B1,30-39,Caribe,Salud y educación
+********0212,1570000,CUST-EFF566ED233F,20-29,Andina,Salud y educación
+********0213,1820000,CUST-B819766D8D91,60-69,Pacífica,Servicios profesionales
+********0214,3260000,CUST-B26686D9836B,50-59,Andina,Comercio y oficios
+********0215,2710000,CUST-E943F75D62FD,20-29,Andina,Salud y educación
+********0216,3050000,CUST-3F33BBD995DE,30-39,Andina,Salud y educación
+********0217,2320000,CUST-A46A8EC72348,50-59,Caribe,Comercio y oficios
+********0218,5880000,CUST-382725AD5BF2,60-69,Andina,Servicios profesionales
+********0219,2240000,CUST-0705B6044E1C,50-59,Pacífica,Salud y educación
+********0220,2400000,CUST-8B6153E52F61,30-39,Caribe,Comercio y oficios
+********0221,4900000,CUST-357DC0C95892,60-69,Andina,Comercio y oficios
+********0222,2010000,CUST-49ECF5DA62B4,30-39,Andina,Salud y educación
+********0223,4530000,CUST-9B49B608AB7E,30-39,Andina,Salud y educación
+********0224,2090000,CUST-B59C722A1FDA,30-39,Caribe,Tecnología y diseño
+********0225,2600000,CUST-68AA8F9D12D4,60-69,Pacífica,Salud y educación
+********0226,2690000,CUST-1E2C3A466C33,20-29,Caribe,Servicios profesionales
+********0227,4190000,CUST-12FB73276E80,20-29,Andina,Servicios profesionales
+********0228,3050000,CUST-FDA7913ADF67,40-49,Caribe,Servicios profesionales
+********0229,3220000,CUST-3A5B4C9AC838,50-59,Andina,Salud y educación
+********0230,4390000,CUST-E0D4FF0A9E8A,60-69,Andina,Servicios profesionales
+********0231,3760000,CUST-7A380EBC836A,50-59,Andina,Servicios profesionales
+********0232,6460000,CUST-1DEC8EECA720,30-39,Andina,Servicios profesionales
+********0233,5010000,CUST-776CC67B7BFC,50-59,Andina,Comercio y oficios
+********0234,5560000,CUST-6917A961145E,50-59,Andina,Servicios profesionales
+********0235,4680000,CUST-0EF76008B537,40-49,Andina,Salud y educación
+********0236,4150000,CUST-3CEC52AAECF6,40-49,Andina,Servicios profesionales
+********0237,2690000,CUST-DF3244028A49,30-39,Andina,Comercio y oficios
+********0238,2700000,CUST-E74BD693DEE9,40-49,Andina,Comercio y oficios
+********0239,3800000,CUST-8D4B1F446364,60-69,Andina,Servicios profesionales
+********0240,4890000,CUST-7E8C56F782BD,30-39,Andina,Comercio y oficios
+********0241,2870000,CUST-3E76A57E08FC,40-49,Andina,Tecnología y diseño
+********0242,6260000,CUST-7C2C2BC5E8C6,60-69,Andina,Salud y educación
+********0243,4710000,CUST-0FCFF13C79B6,60-69,Andina,Salud y educación
+********0244,4060000,CUST-53580899E203,60-69,Andina,Salud y educación
+********0245,2450000,CUST-B654289AA086,30-39,Andina,Servicios profesionales
+********0246,5010000,CUST-AF283AB73173,60-69,Andina,Salud y educación
+********0247,1040000,CUST-9E593F4B8E5C,20-29,Andina,Servicios profesionales
+********0248,4620000,CUST-183BF41AA1C1,60-69,Andina,Salud y educación
+********0249,4470000,CUST-BAFD8CAD31F9,30-39,Andina,Servicios profesionales
+********0250,4470000,CUST-85185674E0CF,50-59,Andina,Servicios profesionales
+********0251,2760000,CUST-D2FA39ED50D5,20-29,Caribe,Comercio y oficios
+********0252,3680000,CUST-91E26138BCAA,50-59,Andina,Servicios profesionales
+********0253,5060000,CUST-662D6FE2940E,60-69,Pacífica,Salud y educación
+********0254,4450000,CUST-D203DBDD4C25,40-49,Andina,Tecnología y diseño
+********0255,2850000,CUST-6108EDC939A1,40-49,Andina,Tecnología y diseño
+********0256,3150000,CUST-7AC28D891CE8,20-29,Andina,Salud y educación
+********0257,3680000,CUST-F06B09DCF4ED,30-39,Caribe,Comercio y oficios
+********0258,3520000,CUST-8556C1775B9F,20-29,Pacífica,Servicios profesionales
+********0259,2540000,CUST-6ABCFEB9BD84,50-59,Caribe,Servicios profesionales
+********0260,4030000,CUST-140961B88B52,60-69,Andina,Salud y educación
+********0261,3870000,CUST-5BF1B382CABF,50-59,Andina,Servicios profesionales
+********0262,7330000,CUST-170E96C2D8DE,60-69,Andina,Tecnología y diseño
+********0263,5290000,CUST-F08E9E2549A7,50-59,Andina,Tecnología y diseño
+********0264,2630000,CUST-18C885C960C0,20-29,Andina,Tecnología y diseño
+********0265,4300000,CUST-55F888A0F453,30-39,Andina,Comercio y oficios
+********0266,3070000,CUST-5459EB1C8786,60-69,Andina,Salud y educación
+********0267,3140000,CUST-B2BE2FFB03F0,50-59,Caribe,Tecnología y diseño
+********0268,3100000,CUST-95E977021BA8,60-69,Andina,Salud y educación
+********0269,3410000,CUST-95BFCA36ACBE,50-59,Andina,Servicios profesionales
+********0270,4030000,CUST-AA237E172BD9,40-49,Andina,Servicios profesionales
+********0271,2710000,CUST-8233C7B48ECB,30-39,Andina,Salud y educación
+********0272,3590000,CUST-F507CBEE511F,20-29,Andina,Comercio y oficios
+********0273,2210000,CUST-3202E4ABC269,20-29,Andina,Salud y educación
+********0274,2750000,CUST-EB36E3D7DB8F,30-39,Andina,Comercio y oficios
+********0275,4390000,CUST-8B462CC2E5C9,20-29,Andina,Tecnología y diseño
+********0276,4310000,CUST-3FE211AE082A,40-49,Caribe,Tecnología y diseño
+********0277,3810000,CUST-9DF965A6B38E,40-49,Andina,Servicios profesionales
+********0278,3550000,CUST-8357836225DC,60-69,Andina,Comercio y oficios
+********0279,3510000,CUST-F1D85972A4E6,50-59,Andina,Servicios profesionales
+********0280,5290000,CUST-879CE893F156,30-39,Andina,Servicios profesionales
+********0281,2830000,CUST-690F79E566B8,60-69,Pacífica,Servicios profesionales
+********0282,4320000,CUST-D30DAE25C956,50-59,Andina,Salud y educación
+********0283,3380000,CUST-7877B3AE1019,20-29,Andina,Salud y educación
+********0284,4560000,CUST-24E5F01D8090,50-59,Andina,Salud y educación
+********0285,9740000,CUST-629041171DCC,50-59,Andina,Salud y educación
+********0286,2640000,CUST-B16CCDDE75B9,40-49,Andina,Comercio y oficios
+********0287,1590000,CUST-9CA44FFF8166,40-49,Andina,Tecnología y diseño
+********0288,4440000,CUST-A3C794E7904D,60-69,Andina,Tecnología y diseño
+********0289,5580000,CUST-0B696BAA221B,60-69,Andina,Servicios profesionales
+********0290,4770000,CUST-6EF66003C289,50-59,Andina,Salud y educación
+********0291,3110000,CUST-F084282146F7,20-29,Andina,Comercio y oficios
+********0292,5420000,CUST-0F69BA3D6B5E,50-59,Andina,Servicios profesionales
+********0293,2280000,CUST-42926EE9FE6D,50-59,Andina,Tecnología y diseño
+********0294,4480000,CUST-12D6C3211D05,50-59,Andina,Tecnología y diseño
+********0295,4590000,CUST-7CCA43458EE2,60-69,Andina,Servicios profesionales
+********0296,3570000,CUST-43C68E3F5442,50-59,Andina,Servicios profesionales
+********0297,4750000,CUST-C850BDB6F314,30-39,Andina,Servicios profesionales
+********0298,4110000,CUST-AB3BFD6D011D,50-59,Andina,Comercio y oficios
+********0299,3180000,CUST-3B099F7EDE79,60-69,Caribe,Tecnología y diseño
+********0300,4300000,CUST-E6F843471BBD,50-59,Andina,Servicios profesionales
+********0301,7860000,CUST-0E2E01940799,60-69,Andina,Servicios profesionales
+********0302,6840000,CUST-5691ABD06CBF,50-59,Andina,Servicios profesionales
+********0303,2920000,CUST-F4BB03DB8E7A,30-39,Andina,Comercio y oficios
+********0304,4330000,CUST-B9A52DFD331D,60-69,Andina,Salud y educación
+********0305,3010000,CUST-D58F2817033E,40-49,Andina,Servicios profesionales
+********0306,2690000,CUST-442C06571652,60-69,Andina,Salud y educación
+********0307,3590000,CUST-7DCB053DE7CB,40-49,Andina,Servicios profesionales
+********0308,3700000,CUST-69BC4D75E4A0,60-69,Caribe,Servicios profesionales
+********0309,1280000,CUST-DEB70B3A6FD6,20-29,Caribe,Salud y educación
+********0310,4550000,CUST-F4AF9928DD17,60-69,Andina,Salud y educación
+********0311,2530000,CUST-E65916AE868C,20-29,Andina,Salud y educación
+********0312,4070000,CUST-7185524D4592,20-29,Andina,Tecnología y diseño
+********0313,4280000,CUST-8525C9C9D087,20-29,Andina,Servicios profesionales
+********0314,2920000,CUST-5B674D7F79B8,30-39,Andina,Tecnología y diseño
+********0315,2010000,CUST-4B3627773F1A,30-39,Caribe,Salud y educación
+********0316,2000000,CUST-6230B31A9C12,30-39,Andina,Salud y educación
+********0317,4510000,CUST-D79C559F9047,30-39,Andina,Servicios profesionales
+********0318,2300000,CUST-7D8A61D56970,30-39,Andina,Comercio y oficios
+********0319,3090000,CUST-DC964FD2469E,60-69,Andina,Comercio y oficios
+********0320,4400000,CUST-9907A55D011D,60-69,Andina,Servicios profesionales
+********0321,2980000,CUST-36C6046BA860,40-49,Andina,Servicios profesionales
+********0322,2270000,CUST-4C68413D5CB2,40-49,Andina,Salud y educación
+********0323,3930000,CUST-1977C15DF3C1,20-29,Andina,Tecnología y diseño
+********0324,3490000,CUST-391C2FF7B001,40-49,Pacífica,Servicios profesionales
+********0325,3480000,CUST-3B80CB7BF786,60-69,Andina,Salud y educación
+********0326,3470000,CUST-4F3A4DA054CE,50-59,Andina,Servicios profesionales
+********0327,3830000,CUST-7900D94C57F5,20-29,Andina,Tecnología y diseño
+********0328,6880000,CUST-4D065BE55A38,40-49,Andina,Salud y educación
+********0329,6330000,CUST-C9026A17D556,30-39,Andina,Tecnología y diseño
+********0330,3650000,CUST-B13DDB41E1F1,20-29,Andina,Servicios profesionales
+********0331,4930000,CUST-8D4963ABADA6,20-29,Andina,Salud y educación
+********0332,2560000,CUST-FDA9C4F5DEA6,50-59,Andina,Servicios profesionales
+********0333,3840000,CUST-23C4F3E2F2AE,50-59,Caribe,Servicios profesionales
+********0334,2590000,CUST-03D14B0E394A,30-39,Andina,Comercio y oficios
+********0335,2190000,CUST-B9EBD8CD6AE0,30-39,Andina,Comercio y oficios
+********0336,3900000,CUST-E6522BCE5403,30-39,Andina,Comercio y oficios
+********0337,4120000,CUST-D2581A61912C,20-29,Andina,Tecnología y diseño
+********0338,2450000,CUST-178244C13F02,20-29,Andina,Servicios profesionales
+********0339,3310000,CUST-5C6C8E652B81,50-59,Andina,Salud y educación
+********0340,3420000,CUST-3395E24D2283,50-59,Andina,Servicios profesionales
+********0341,2710000,CUST-E426CB6D9D07,50-59,Andina,Tecnología y diseño
+********0342,3580000,CUST-727886AE7599,40-49,Caribe,Servicios profesionales
+********0343,4040000,CUST-BE4F70B17513,50-59,Andina,Servicios profesionales
+********0344,3200000,CUST-910B0C1C2EC6,20-29,Andina,Tecnología y diseño
+********0345,3180000,CUST-BC36970B80DD,30-39,Andina,Servicios profesionales
+********0346,3310000,CUST-56A37CCE3F05,40-49,Andina,Comercio y oficios
+********0347,2200000,CUST-CE6AADC0D024,30-39,Andina,Tecnología y diseño
+********0348,3350000,CUST-F999AF0294EC,20-29,Andina,Tecnología y diseño
+********0349,2220000,CUST-3F90B05F4CB1,20-29,Andina,Tecnología y diseño
+********0350,3180000,CUST-9947F5064C88,20-29,Andina,Servicios profesionales
+********0351,7410000,CUST-3382BBB01ABA,40-49,Pacífica,Servicios profesionales
+********0352,4680000,CUST-CFD79050BCDA,50-59,Caribe,Comercio y oficios
+********0353,2050000,CUST-49634BDE7CE8,20-29,Pacífica,Comercio y oficios
+********0354,5030000,CUST-8A78A4C01358,30-39,Andina,Comercio y oficios
+********0355,3090000,CUST-8DD79E3CEED5,50-59,Andina,Salud y educación
+********0356,6400000,CUST-C7225123E231,50-59,Andina,Servicios profesionales
+********0357,2310000,CUST-8E7EE2FBDD06,60-69,Andina,Tecnología y diseño
+********0358,2170000,CUST-664E7BF3BEC6,20-29,Andina,Servicios profesionales
+********0359,3150000,CUST-6FA9CAB177A0,60-69,Andina,Servicios profesionales
+********0360,2740000,CUST-A1BD821F0A16,20-29,Andina,Servicios profesionales
+********0361,3660000,CUST-29A2DC33DC54,20-29,Andina,Salud y educación
+********0362,7400000,CUST-E0758855CC81,50-59,Andina,Servicios profesionales
+********0363,4030000,CUST-28C91B5C4D5A,50-59,Caribe,Salud y educación
+********0364,3620000,CUST-39EC3CA351A6,40-49,Andina,Comercio y oficios
+********0365,3460000,CUST-98BB1A0743D2,40-49,Andina,Tecnología y diseño
+********0366,4070000,CUST-CDA202176CC8,30-39,Andina,Salud y educación
+********0367,8790000,CUST-FCD7CA7DAF18,40-49,Andina,Tecnología y diseño
+********0368,2860000,CUST-4FE548A46C10,50-59,Andina,Servicios profesionales
+********0369,5040000,CUST-7DDB4A956473,50-59,Andina,Servicios profesionales
+********0370,2440000,CUST-E858E248EDE4,20-29,Andina,Salud y educación
+********0371,1520000,CUST-6691D6C05126,20-29,Andina,Salud y educación
+********0372,4570000,CUST-5D58407315A5,50-59,Andina,Comercio y oficios
+********0373,7120000,CUST-9A934C00A034,50-59,Andina,Comercio y oficios
+********0374,2900000,CUST-6B218818255C,30-39,Andina,Servicios profesionales
+********0375,3290000,CUST-0CC04FBC2B10,20-29,Andina,Salud y educación
+********0376,2840000,CUST-943874EEAEF8,20-29,Andina,Servicios profesionales
+********0377,3880000,CUST-97A6200D6AEC,60-69,Andina,Servicios profesionales
+********0378,4890000,CUST-9BEA2C9B4F68,50-59,Pacífica,Tecnología y diseño
+********0379,4060000,CUST-4265239F271A,60-69,Caribe,Salud y educación
+********0380,5480000,CUST-BBBBE72DDE85,60-69,Andina,Salud y educación
+********0381,3350000,CUST-4243855C7032,50-59,Pacífica,Servicios profesionales
+********0382,2430000,CUST-DC4D8147F96D,30-39,Andina,Salud y educación
+********0383,3440000,CUST-E756A05C1D02,20-29,Andina,Comercio y oficios
+********0384,2600000,CUST-5297A4CE611A,40-49,Andina,Servicios profesionales
+********0385,2580000,CUST-6D0C1DC8D05D,30-39,Andina,Servicios profesionales
+********0386,2110000,CUST-F6A4BEDF1B5C,20-29,Caribe,Comercio y oficios
+********0387,4470000,CUST-69F045451FCC,20-29,Andina,Servicios profesionales
+********0388,2640000,CUST-423185A15312,20-29,Pacífica,Comercio y oficios
+********0389,2540000,CUST-8D42F2CB42A5,60-69,Caribe,Servicios profesionales
+********0390,2690000,CUST-A6029A76B830,20-29,Pacífica,Salud y educación
+********0391,1740000,CUST-863617C1F88E,40-49,Caribe,Salud y educación
+********0392,5840000,CUST-3F0C023401F4,40-49,Andina,Tecnología y diseño
+********0393,2460000,CUST-24BFB365FC2A,20-29,Andina,Tecnología y diseño
+********0394,4420000,CUST-3E6B431B3454,20-29,Andina,Tecnología y diseño
+********0395,3240000,CUST-2C58FCB85108,30-39,Pacífica,Salud y educación
+********0396,3370000,CUST-3F57855032DB,60-69,Andina,Comercio y oficios
+********0397,5410000,CUST-E6FD5C4A716A,60-69,Andina,Comercio y oficios
+********0398,2710000,CUST-03383585DB3E,40-49,Andina,Tecnología y diseño
+********0399,3830000,CUST-CDA5D675893B,50-59,Andina,Servicios profesionales
+********0400,5180000,CUST-49C798DB3B55,60-69,Andina,Tecnología y diseño
+********0401,3610000,CUST-516C5B4643FB,60-69,Andina,Comercio y oficios
+********0402,2430000,CUST-14CBDA70643C,20-29,Andina,Tecnología y diseño
+********0403,3890000,CUST-B004C901F486,40-49,Andina,Servicios profesionales
+********0404,2900000,CUST-2149F0FD6B28,30-39,Andina,Servicios profesionales
+********0405,3940000,CUST-43240A0B9102,60-69,Caribe,Salud y educación
+********0406,3140000,CUST-4A814A0CD983,30-39,Pacífica,Servicios profesionales
+********0407,3120000,CUST-A556D1A15655,60-69,Caribe,Comercio y oficios
+********0408,2800000,CUST-9A93B316C3DE,50-59,Andina,Salud y educación
+********0409,4850000,CUST-8F8E7EE5DE19,40-49,Caribe,Tecnología y diseño
+********0410,4250000,CUST-A51FA7119AB6,50-59,Caribe,Tecnología y diseño
+********0411,4690000,CUST-D610F51C8F12,40-49,Andina,Servicios profesionales
+********0412,6420000,CUST-7F62B8D68857,50-59,Andina,Salud y educación
+********0413,2950000,CUST-452C35688B44,40-49,Andina,Comercio y oficios
+********0414,3240000,CUST-2F531EA4F515,40-49,Caribe,Salud y educación
+********0415,1980000,CUST-C703596A8ACA,50-59,Andina,Salud y educación
+********0416,1840000,CUST-3EDA10081DA6,40-49,Andina,Servicios profesionales
+********0417,2150000,CUST-F3F39EF4712B,40-49,Andina,Comercio y oficios
+********0418,4170000,CUST-6215874931BC,50-59,Andina,Servicios profesionales
+********0419,2440000,CUST-93F59E6CAB81,30-39,Andina,Tecnología y diseño
+********0420,2910000,CUST-93A95709785C,20-29,Andina,Servicios profesionales
+********0421,2550000,CUST-2721010BE829,20-29,Andina,Tecnología y diseño
+********0422,4510000,CUST-E0AE0C1CD5E1,60-69,Pacífica,Servicios profesionales
+********0423,3240000,CUST-E59A3FFB80B9,50-59,Andina,Comercio y oficios
+********0424,4490000,CUST-94944B9CB5CE,50-59,Andina,Servicios profesionales
+********0425,6350000,CUST-2B1F07FA15C9,50-59,Andina,Tecnología y diseño
+********0426,3090000,CUST-4C1046F41503,20-29,Caribe,Salud y educación
+********0427,5970000,CUST-22AAB75B934C,40-49,Pacífica,Salud y educación
+********0428,3700000,CUST-E4A670816522,30-39,Caribe,Servicios profesionales
+********0429,4240000,CUST-335BA2C42B83,50-59,Andina,Servicios profesionales
+********0430,5170000,CUST-364D58E8AC4D,30-39,Andina,Comercio y oficios
+********0431,3200000,CUST-360EA6A75265,40-49,Andina,Servicios profesionales
+********0432,3090000,CUST-F698B111B3E9,40-49,Andina,Servicios profesionales
+********0433,4350000,CUST-FED9E148DD55,40-49,Andina,Tecnología y diseño
+********0434,2560000,CUST-1DF300532DD3,60-69,Andina,Salud y educación
+********0435,4500000,CUST-476663CA1090,50-59,Pacífica,Comercio y oficios
+********0436,4900000,CUST-2866B087BF90,30-39,Andina,Tecnología y diseño
+********0437,4470000,CUST-88C5A565F129,50-59,Andina,Servicios profesionales
+********0438,2850000,CUST-575D65598788,30-39,Andina,Salud y educación
+********0439,4250000,CUST-3AEF935B7AD2,50-59,Andina,Comercio y oficios
+********0440,3890000,CUST-BAA35D55D307,60-69,Caribe,Servicios profesionales
+********0441,4900000,CUST-65BD628B6CC3,50-59,Andina,Servicios profesionales
+********0442,5360000,CUST-DEDD70A8C13A,50-59,Andina,Servicios profesionales
+********0443,2560000,CUST-40D9F7AC2314,30-39,Pacífica,Salud y educación
+********0444,4010000,CUST-AD58371BB9D0,50-59,Andina,Tecnología y diseño
+********0445,3900000,CUST-9BAD47A8BFAE,40-49,Caribe,Salud y educación
+********0446,1870000,CUST-77CB81B03A5B,20-29,Pacífica,Comercio y oficios
+********0447,3570000,CUST-06392566E05B,60-69,Andina,Servicios profesionales
+********0448,4730000,CUST-95DAA4EE1202,50-59,Andina,Comercio y oficios
+********0449,3620000,CUST-031427FB08D1,40-49,Andina,Servicios profesionales
+********0450,5390000,CUST-055E340F2841,60-69,Andina,Tecnología y diseño
+********0451,2890000,CUST-6D67328B2782,30-39,Caribe,Comercio y oficios
+********0452,2090000,CUST-6577418A0547,20-29,Andina,Salud y educación
+********0453,3740000,CUST-876B8C5E0D41,50-59,Andina,Servicios profesionales
+********0454,3430000,CUST-6C3C2DF87EA8,60-69,Andina,Salud y educación
+********0455,4520000,CUST-3D9958C8B900,60-69,Andina,Salud y educación
+********0456,2180000,CUST-61B57410FFC6,40-49,Andina,Comercio y oficios
+********0457,1500000,CUST-684B791B2716,30-39,Caribe,Servicios profesionales
+********0458,2120000,CUST-5CA9B46E00E4,60-69,Andina,Servicios profesionales
+********0459,3270000,CUST-4E66235B378E,60-69,Andina,Tecnología y diseño
+********0460,5250000,CUST-931EBDE780EF,40-49,Andina,Servicios profesionales
+********0461,4230000,CUST-B7D3803F6DF6,20-29,Andina,Servicios profesionales
+********0462,1940000,CUST-FF6B5B2EA5AE,40-49,Andina,Salud y educación
+********0463,3290000,CUST-35D19F72E70D,60-69,Andina,Salud y educación
+********0464,2980000,CUST-46CEB940B106,50-59,Andina,Servicios profesionales
+********0465,4220000,CUST-AFBF7D919142,50-59,Pacífica,Tecnología y diseño
+********0466,4880000,CUST-C5021A5727D9,50-59,Andina,Tecnología y diseño
+********0467,3410000,CUST-F0EC0DE077CF,60-69,Andina,Salud y educación
+********0468,4560000,CUST-8CF6D582EE48,60-69,Andina,Tecnología y diseño
+********0469,2060000,CUST-B3FD8B99B3DA,40-49,Andina,Servicios profesionales
+********0470,6010000,CUST-259F9C833856,30-39,Andina,Tecnología y diseño
+********0471,2020000,CUST-4C1B43FFCA8F,50-59,Andina,Salud y educación
+********0472,2600000,CUST-BB6E044BE93F,30-39,Pacífica,Comercio y oficios
+********0473,4190000,CUST-9977E4F0BBCA,50-59,Andina,Comercio y oficios
+********0474,2850000,CUST-D68A1F59075C,20-29,Andina,Tecnología y diseño
+********0475,2520000,CUST-58BF25B9CE95,30-39,Andina,Comercio y oficios
+********0476,2130000,CUST-FD52D06DD7C8,50-59,Pacífica,Comercio y oficios
+********0477,3510000,CUST-D759F16209B0,20-29,Andina,Comercio y oficios
+********0478,2410000,CUST-31C7A2C82400,20-29,Caribe,Servicios profesionales
+********0479,2240000,CUST-67066FCA79EE,30-39,Andina,Tecnología y diseño
+********0480,4610000,CUST-73CEB6A67BA9,50-59,Andina,Salud y educación
+********0481,1850000,CUST-19F6FE16ADF5,30-39,Pacífica,Servicios profesionales
+********0482,2630000,CUST-0D555ACC042C,50-59,Caribe,Comercio y oficios
+********0483,6440000,CUST-BBBE9E592C2D,60-69,Andina,Tecnología y diseño
+********0484,3470000,CUST-5E54626F6A0B,30-39,Caribe,Tecnología y diseño
+********0485,2240000,CUST-8C0C84144722,50-59,Andina,Salud y educación
+********0486,4160000,CUST-DCEB6F5ACD30,30-39,Pacífica,Tecnología y diseño
+********0487,3440000,CUST-AC1A00211DD4,60-69,Andina,Tecnología y diseño
+********0488,4520000,CUST-B38209D86BD6,20-29,Andina,Salud y educación
+********0489,4610000,CUST-D245A364F64F,30-39,Andina,Tecnología y diseño
+********0490,2870000,CUST-A05312DE590E,20-29,Andina,Servicios profesionales
+********0491,4420000,CUST-0243CD7910D4,50-59,Andina,Salud y educación
+********0492,5260000,CUST-A800876C5946,20-29,Andina,Tecnología y diseño
+********0493,3580000,CUST-07CCFCC793B7,20-29,Andina,Servicios profesionales
+********0494,3290000,CUST-591DAE65127C,30-39,Andina,Servicios profesionales
+********0495,3610000,CUST-9823A00413E6,30-39,Andina,Comercio y oficios
+********0496,5110000,CUST-DA0A527AD1E4,30-39,Andina,Servicios profesionales
+********0497,3610000,CUST-E0D01D89592A,60-69,Andina,Servicios profesionales
+********0498,4220000,CUST-421F1C9BA91B,50-59,Andina,Servicios profesionales
+********0499,6070000,CUST-7971AAC511A4,40-49,Andina,Servicios profesionales
+********0500,1860000,CUST-EF169A94DB6A,40-49,Andina,Tecnología y diseño
+********0501,2380000,CUST-96FF626574BB,30-39,Andina,Servicios profesionales
+********0502,3090000,CUST-A86E7F3BED60,50-59,Pacífica,Tecnología y diseño
+********0503,4630000,CUST-895817A6D1E1,50-59,Andina,Servicios profesionales
+********0504,3250000,CUST-EB2F2930EA57,20-29,Andina,Servicios profesionales
+********0505,3380000,CUST-9DABB6241A08,40-49,Andina,Comercio y oficios
+********0506,4360000,CUST-D37B5426D861,60-69,Andina,Comercio y oficios
+********0507,1220000,CUST-88EF6ED871B4,30-39,Andina,Salud y educación
+********0508,6080000,CUST-87E6F57665F8,40-49,Andina,Tecnología y diseño
+********0509,3020000,CUST-262A582BC602,30-39,Andina,Tecnología y diseño
+********0510,3380000,CUST-D2DB48EEE59D,50-59,Andina,Salud y educación
+********0511,1850000,CUST-F934D47911E4,30-39,Andina,Servicios profesionales
+********0512,2500000,CUST-FCDD17D8B0D0,20-29,Andina,Comercio y oficios
+********0513,3160000,CUST-77318B752261,20-29,Pacífica,Servicios profesionales
+********0514,3740000,CUST-36F10EBD3A91,20-29,Andina,Servicios profesionales
+********0515,3840000,CUST-7D5468DA25A4,20-29,Pacífica,Servicios profesionales
+********0516,4930000,CUST-021C5FC94B79,50-59,Andina,Servicios profesionales
+********0517,4570000,CUST-EC406D05F0F2,20-29,Andina,Servicios profesionales
+********0518,3750000,CUST-32E13C5A4FBE,20-29,Andina,Comercio y oficios
+********0519,3880000,CUST-E417970605FE,20-29,Andina,Servicios profesionales
+********0520,2140000,CUST-9CBA7D565825,30-39,Andina,Salud y educación
+********0521,2950000,CUST-34A51022ACA0,20-29,Andina,Servicios profesionales
+********0522,5790000,CUST-37275E74CF0B,60-69,Andina,Comercio y oficios
+********0523,2810000,CUST-19C811FCB9ED,60-69,Caribe,Comercio y oficios
+********0524,3810000,CUST-C9836DBD7610,30-39,Andina,Comercio y oficios
+********0525,6080000,CUST-4247062DD8BB,50-59,Andina,Servicios profesionales
+********0526,5790000,CUST-83D99805AAAB,40-49,Andina,Tecnología y diseño
+********0527,2390000,CUST-5F0C45E83086,30-39,Andina,Salud y educación
+********0528,2230000,CUST-E2FF70A546DC,40-49,Pacífica,Comercio y oficios
+********0529,1810000,CUST-9B2AE09367CC,20-29,Andina,Servicios profesionales
+********0530,2350000,CUST-EC3CA7602620,30-39,Andina,Servicios profesionales
+********0531,1940000,CUST-6A82E1FA11A3,40-49,Andina,Salud y educación
+********0532,4540000,CUST-AC42478B43BD,30-39,Andina,Tecnología y diseño
+********0533,5420000,CUST-08D03548779C,60-69,Andina,Tecnología y diseño
+********0534,4160000,CUST-15C872D25199,40-49,Andina,Comercio y oficios
+********0535,4290000,CUST-5EB6ACCCD8AB,20-29,Caribe,Comercio y oficios
+********0536,4690000,CUST-57D1A653A8B4,20-29,Andina,Tecnología y diseño
+********0537,2740000,CUST-23DFD2A7EE9A,50-59,Andina,Salud y educación
+********0538,4240000,CUST-A5D8315EF12B,60-69,Andina,Salud y educación
+********0539,6240000,CUST-D29189F91A85,60-69,Andina,Servicios profesionales
+********0540,3090000,CUST-AD4F07C4ADD3,20-29,Andina,Comercio y oficios
+********0541,6030000,CUST-9070D5AEE55B,50-59,Andina,Servicios profesionales
+********0542,3140000,CUST-F1A94899BBDC,40-49,Andina,Servicios profesionales
+********0543,2240000,CUST-024B3A3ADF87,60-69,Andina,Salud y educación
+********0544,5510000,CUST-B23D8F2D6845,50-59,Andina,Tecnología y diseño
+********0545,5000000,CUST-EA7017ADC1B3,40-49,Andina,Servicios profesionales
+********0546,1840000,CUST-06C82BCD70C7,20-29,Andina,Comercio y oficios
+********0547,4990000,CUST-16333AEAE7EF,50-59,Caribe,Tecnología y diseño
+********0548,3430000,CUST-E66AC5FFE047,30-39,Andina,Servicios profesionales
+********0549,3770000,CUST-A8D7E32C4F40,30-39,Andina,Servicios profesionales
+********0550,2300000,CUST-F8C8170CCD75,40-49,Andina,Servicios profesionales
+********0551,4770000,CUST-28B1808BDBC4,30-39,Andina,Servicios profesionales
+********0552,2820000,CUST-F5BBF860964F,40-49,Andina,Tecnología y diseño
+********0553,2900000,CUST-4F61031735A9,30-39,Andina,Servicios profesionales
+********0554,2680000,CUST-A17B9182A7BC,60-69,Pacífica,Servicios profesionales
+********0555,4850000,CUST-C2BD89732C15,20-29,Andina,Tecnología y diseño
+********0556,4340000,CUST-541FC77DA9D0,60-69,Andina,Servicios profesionales
+********0557,3600000,CUST-FA96F8CF2841,60-69,Andina,Salud y educación
+********0558,2350000,CUST-65C833C361F4,50-59,Andina,Comercio y oficios
+********0559,4140000,CUST-1FB5F1D2DF91,40-49,Andina,Salud y educación
+********0560,4070000,CUST-2211A581D491,40-49,Andina,Comercio y oficios
+********0561,4100000,CUST-A6567B232160,50-59,Andina,Servicios profesionales
+********0562,5870000,CUST-48DD1BB60B84,60-69,Andina,Comercio y oficios
+********0563,4450000,CUST-3181E4E6FAC0,50-59,Andina,Salud y educación
+********0564,3610000,CUST-62DC43080E15,30-39,Andina,Servicios profesionales
+********0565,5610000,CUST-B1D114EFF1FF,60-69,Andina,Salud y educación
+********0566,3830000,CUST-1DE3528FBAAA,30-39,Andina,Tecnología y diseño
+********0567,4280000,CUST-CE2FDD0DF0F3,40-49,Andina,Salud y educación
+********0568,1660000,CUST-094EBA0DADCC,20-29,Andina,Comercio y oficios
+********0569,4800000,CUST-0C7DEF5155FD,40-49,Andina,Servicios profesionales
+********0570,3570000,CUST-FC85F55B6F65,50-59,Caribe,Salud y educación
+********0571,3670000,CUST-153833096CA2,20-29,Pacífica,Servicios profesionales
+********0572,3950000,CUST-F349A63A5857,20-29,Pacífica,Tecnología y diseño
+********0573,4490000,CUST-5BA054A363B1,50-59,Andina,Servicios profesionales
+********0574,6450000,CUST-1BCB1F640870,60-69,Andina,Servicios profesionales
+********0575,1860000,CUST-33A549531877,20-29,Andina,Servicios profesionales
+********0576,3740000,CUST-F516F5414493,50-59,Caribe,Tecnología y diseño
+********0577,3140000,CUST-FD9E44A63CBC,50-59,Andina,Servicios profesionales
+********0578,2270000,CUST-5CC54A3E77C5,50-59,Andina,Tecnología y diseño
+********0579,2380000,CUST-DBFBA8A4FBD7,40-49,Andina,Comercio y oficios
+********0580,4610000,CUST-1A718AAFAE09,50-59,Andina,Servicios profesionales
+********0581,2900000,CUST-9E0647E94FF6,30-39,Andina,Tecnología y diseño
+********0582,2300000,CUST-1FFB1105E646,30-39,Andina,Tecnología y diseño
+********0583,2560000,CUST-5B64BBF7C243,40-49,Andina,Comercio y oficios
+********0584,2990000,CUST-6AAFDC1DAA34,20-29,Andina,Comercio y oficios
+********0585,2970000,CUST-923CCD4CED30,50-59,Andina,Salud y educación
+********0586,4840000,CUST-088C8F61CEC9,20-29,Andina,Tecnología y diseño
+********0587,3650000,CUST-1FF2DC5E40F2,20-29,Andina,Servicios profesionales
+********0588,3470000,CUST-5AD36B328D1E,40-49,Andina,Salud y educación
+********0589,2510000,CUST-C37D29F8A7D7,50-59,Andina,Salud y educación
+********0590,6300000,CUST-F0F6C8AAEFD6,50-59,Caribe,Comercio y oficios
+********0591,3640000,CUST-7ECF81DE6AB2,60-69,Andina,Salud y educación
+********0592,3920000,CUST-B39BF5E176A5,50-59,Pacífica,Tecnología y diseño
+********0593,2740000,CUST-23E3D18E1789,40-49,Andina,Comercio y oficios
+********0594,3090000,CUST-7346FA1DF98B,50-59,Andina,Tecnología y diseño
+********0595,4260000,CUST-6696B74B2F05,40-49,Andina,Salud y educación
+********0596,2160000,CUST-48CA2639752F,20-29,Andina,Salud y educación
+********0597,6090000,CUST-A1D831C137DC,20-29,Andina,Comercio y oficios
+********0598,4030000,CUST-CF1E02F40337,30-39,Andina,Tecnología y diseño
+********0599,4140000,CUST-600D5666FF90,50-59,Caribe,Tecnología y diseño
+********0600,3960000,CUST-03ED8526CE26,30-39,Caribe,Comercio y oficios
