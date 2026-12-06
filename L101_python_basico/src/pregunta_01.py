@@ -8,4 +8,9 @@ def pregunta_01():
         214
     """
 
-    raise NotImplementedError
+    import csv
+    import gzip
+
+    with gzip.open("data/data.csv.gz", "rt", encoding="utf-8") as file:
+        rows = csv.reader(file, delimiter="\t")
+        return sum(int(row[1]) for row in rows)

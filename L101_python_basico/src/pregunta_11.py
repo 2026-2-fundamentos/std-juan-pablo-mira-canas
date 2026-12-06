@@ -10,4 +10,15 @@ def pregunta_11():
         {"a": 122, "b": 49, "c": 91, ...}
     """
 
-    raise NotImplementedError
+    import csv
+    import gzip
+
+    with gzip.open("data/data.csv.gz", "rt", encoding="utf-8") as file:
+        rows = list(csv.reader(file, delimiter="\t"))
+
+    sums = {}
+    for row in rows:
+        for code in row[3].split(","):
+            sums[code] = sums.get(code, 0) + int(row[1])
+
+    return dict(sorted(sums.items()))
