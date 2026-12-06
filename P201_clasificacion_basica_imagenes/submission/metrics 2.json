@@ -1,0 +1,12 @@
+{
+  "train": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "f1_macro": 1.0
+  },
+  "test": {
+    "accuracy": 0.98,
+    "balanced_accuracy": 0.9797865408381081,
+    "f1_macro": 0.979922728464422
+  }
+}
