@@ -15,4 +15,11 @@ def pregunta_11():
         ...
     """
 
-    raise NotImplementedError
+    import pandas as pd
+
+    tbl1 = pd.read_csv("data/tbl1.tsv", sep="\t")
+    return (
+        tbl1.groupby("c0")["c4"]
+        .agg(lambda letters: ",".join(sorted(letters)))
+        .reset_index()
+    )

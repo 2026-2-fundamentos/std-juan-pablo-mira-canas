@@ -15,4 +15,12 @@ def pregunta_12():
         ...
     """
 
-    raise NotImplementedError
+    import pandas as pd
+
+    tbl2 = pd.read_csv("data/tbl2.tsv", sep="\t")
+    tbl2["c5"] = tbl2["c5a"] + ":" + tbl2["c5b"].astype(str)
+    return (
+        tbl2.groupby("c0")["c5"]
+        .agg(lambda pairs: ",".join(sorted(pairs)))
+        .reset_index()
+    )
