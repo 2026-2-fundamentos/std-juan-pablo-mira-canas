@@ -48,4 +48,60 @@ def main():
         }
     """
 
-    raise NotImplementedError
+    import json
+    import os
+
+    import pandas as pd
+
+    requeridas = [
+        "supplier_id",
+        "supplier",
+        "country",
+        "city",
+        "purchase_date",
+        "amount",
+        "discount",
+        "weight",
+        "units",
+        "unit_price",
+        "contact_email",
+    ]
+
+    # Todo se lee como texto y sin convertir nada a NaN.
+    df = pd.read_csv(
+        "data/ventas.csv.gz", dtype=str, keep_default_na=False, encoding="utf-8-sig"
+    )
+    df.columns = df.columns.str.strip().str.lower().str.replace(" ", "_")
+
+    faltantes = {}
+    for columna in df.columns:
+        valores = df[columna].str.strip()
+        faltantes[columna] = int(valores.isin(["", "N/A"]).sum())
+
+    emails = df["contact_email"].str.strip()
+    emails_validos = emails.str.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+")
+
+    # Lo que no es número (incluidos los faltantes) queda como NaN y se descarta.
+    unidades = pd.to_numeric(df["units"], errors="coerce").dropna()
+    unidades_invalidas = (unidades <= 0) | (unidades % 1 != 0)
+
+    reporte = {
+        "row_count": len(df),
+        "column_count": len(df.columns),
+        "missing_required_columns": sorted(set(requeridas) - set(df.columns)),
+        "unexpected_columns": sorted(set(df.columns) - set(requeridas)),
+        "duplicate_row_count": int(df.duplicated().sum()),
+        "duplicate_supplier_id_row_count": int(
+            df["supplier_id"].duplicated(keep=False).sum()
+        ),
+        "missing_value_count_by_column": faltantes,
+        "invalid_email_count": int((~emails_validos).sum()),
+        "invalid_unit_count": int(unidades_invalidas.sum()),
+        "country_values": sorted(df["country"].unique()),
+    }
+
+    os.makedirs("submission", exist_ok=True)
+    with open("submission/data_quality_report.json", "w", encoding="utf-8") as file:
+        json.dump(reporte, file, indent=2, ensure_ascii=False)
+
+    return reporte

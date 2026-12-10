@@ -26,4 +26,20 @@ def pregunta_01():
         ...
     """
 
-    raise NotImplementedError
+    import os
+
+    import pandas as pd
+
+    os.makedirs("submission", exist_ok=True)
+
+    for division in ["train", "test"]:
+        filas = []
+        for target in ["negative", "neutral", "positive"]:
+            carpeta = f"data/{division}/{target}"
+            for nombre in sorted(os.listdir(carpeta)):
+                with open(f"{carpeta}/{nombre}", encoding="utf-8") as file:
+                    frase = file.read().strip()
+                filas.append({"phrase": frase, "target": target})
+
+        df = pd.DataFrame(filas)
+        df.to_csv(f"submission/{division}_dataset.csv", index=False)
