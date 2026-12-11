@@ -44,4 +44,57 @@ def build_cohort_analysis() -> pd.DataFrame:
         ...
     """
 
-    raise NotImplementedError
+    import os
+
+    import matplotlib
+
+    matplotlib.use("Agg")  # Dibuja sin abrir ventanas.
+    import matplotlib.pyplot as plt
+    import seaborn as sns
+
+    df = pd.read_csv("data/sales.csv.gz", parse_dates=["OrderDate"])
+
+    # Mes de cada compra y mes de la primera compra del cliente.
+    mes = df["OrderDate"].dt.to_period("M")
+    primer_mes = mes.groupby(df["CustomerID"]).transform("min")
+    df["cohort_month"] = primer_mes.astype(str)
+    df["period_index"] = (mes.dt.year - primer_mes.dt.year) * 12 + (
+        mes.dt.month - primer_mes.dt.month
+    )
+
+    cohorts = df.groupby(["cohort_month", "period_index"], as_index=False).agg(
+        active_customers=("CustomerID", "nunique")
+    )
+    tamano = cohorts[cohorts["period_index"] == 0].set_index("cohort_month")
+    cohorts["cohort_size"] = cohorts["cohort_month"].map(tamano["active_customers"])
+    cohorts["retention_rate"] = cohorts["active_customers"] / cohorts["cohort_size"]
+
+    os.makedirs("submission", exist_ok=True)
+    cohorts.to_csv("submission/cohort_retention.csv", index=False)
+
+    # Los períodos no observados quedan como NaN y el mapa los deja vacíos.
+    mapa = cohorts.pivot(
+        index="cohort_month", columns="period_index", values="retention_rate"
+    )
+    fig, ax = plt.subplots(figsize=(10, 6))
+    # El período 0 siempre es 100 %; vmax=0.5 permite distinguir los demás.
+    sns.heatmap(
+        mapa,
+        annot=True,
+        fmt=".0%",
+        cmap="Blues",
+        vmin=0,
+        vmax=0.5,
+        linewidths=0.5,
+        cbar_kws={"format": "%.1f", "label": "Retención", "extend": "max"},
+        ax=ax,
+    )
+    ax.set_title("Retención de clientes por cohorte")
+    ax.set_xlabel("Meses desde la primera compra")
+    ax.set_ylabel("Mes de la primera compra")
+    ax.tick_params(axis="y", rotation=0)
+    fig.tight_layout()
+    fig.savefig("submission/cohort_retention_heatmap.png", dpi=150)
+    plt.close(fig)
+
+    return cohorts

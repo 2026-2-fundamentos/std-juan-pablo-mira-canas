@@ -58,4 +58,47 @@ def pregunta_01() -> tuple[pd.DataFrame, pd.DataFrame]:
         ...
     """
 
-    raise NotImplementedError
+    import os
+
+    df = pd.read_csv("data/flights_by_carrier_day_hour.csv.gz")
+
+    hora = "scheduled_departure_hour"
+    vuelos = ["operated_flights", "delayed_departure_15_flights"]
+    df[vuelos] = df[vuelos].astype(int)
+
+    # 1. Tasa nacional de demora de cada hora.
+    hourly = df.groupby(hora, as_index=False)[vuelos].sum()
+    hourly["delay_rate"] = (
+        hourly["delayed_departure_15_flights"] / hourly["operated_flights"]
+    )
+
+    # 2. Demoras esperadas según los horarios de cada aerolínea.
+    tasa_nacional = hourly.set_index(hora)["delay_rate"]
+    df["expected_delayed_flights"] = df["operated_flights"] * df[hora].map(
+        tasa_nacional
+    )
+    carriers = df.groupby("reporting_airline", as_index=False)[
+        vuelos + ["expected_delayed_flights"]
+    ].sum()
+    carriers = carriers[carriers["operated_flights"] >= 100_000].copy()
+    carriers.insert(
+        3,
+        "delay_rate",
+        carriers["delayed_departure_15_flights"] / carriers["operated_flights"],
+    )
+
+    # 3. Demoras observadas entre esperadas, y los dos rankings.
+    carriers["observed_to_expected_ratio"] = (
+        carriers["delayed_departure_15_flights"] / carriers["expected_delayed_flights"]
+    )
+    carriers["crude_rank"] = carriers["delay_rate"].rank(ascending=False).astype(int)
+    carriers["adjusted_rank"] = (
+        carriers["observed_to_expected_ratio"].rank(ascending=False).astype(int)
+    )
+    carriers = carriers.sort_values("adjusted_rank").reset_index(drop=True)
+
+    os.makedirs("submission", exist_ok=True)
+    hourly.to_csv("submission/hourly_delay_rates.csv", index=False)
+    carriers.to_csv("submission/carrier_adjusted_delays.csv", index=False)
+
+    return hourly, carriers
